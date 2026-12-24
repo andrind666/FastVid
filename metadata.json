@@ -1,0 +1,6 @@
+{
+  "name": "FastVid",
+  "description": "Fast, lightweight offline Android video editor powered by Media3 ExoPlayer and Transformer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
