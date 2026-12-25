@@ -1,0 +1,163 @@
+<resources>
+    <string name="app_name">FastVid</string>
+
+    <!-- Home Screen -->
+    <string name="home_subtitle">Offline Video Editor</string>
+    <string name="home_new_project">New Project</string>
+    <string name="home_recent_projects">Recent Projects</string>
+    <string name="home_open_project">Open</string>
+    <string name="home_empty_title">No projects yet</string>
+    <string name="home_empty_subtitle">Tap New Project to pick a video from your device and start editing offline.</string>
+    <string name="home_delete_project">Delete project</string>
+    <string name="home_delete_confirm_title">Delete project?</string>
+    <string name="home_delete_confirm_body">This removes the project from FastVid. Your original video file will not be deleted.</string>
+    <string name="home_project_count">%1$d saved</string>
+    <string name="home_segments_count">%1$d clips</string>
+    <string name="home_single_segment">1 clip</string>
+    <string name="home_offline_badge">100% Offline</string>
+    <string name="home_new_project_hint">Select one or multiple videos</string>
+
+    <!-- Actions -->
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_done">Done</string>
+    <string name="action_back">Back</string>
+    <string name="action_relink_video">Choose video</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_open_gallery">Done</string>
+    <string name="action_close">Close</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_duplicate">Duplicate</string>
+    <string name="action_save">Save</string>
+    <string name="action_import">Import</string>
+
+    <!-- Import & Errors -->
+    <string name="importing_video">Reading video metadata…</string>
+    <string name="error_video_unreadable">Unable to read this video. It may be corrupted or an unsupported format.</string>
+    <string name="error_video_missing">Source video is no longer available. Re-select the video file to continue editing.</string>
+    <string name="error_video_zero_duration">Selected video has no playable duration.</string>
+    <string name="error_no_video_selected">No video selected.</string>
+    <string name="error_cannot_split">Move the playhead inside a clip away from the edges to split.</string>
+    <string name="error_min_trim">Clip duration must be at least 0.5 seconds.</string>
+    <string name="error_delete_last_segment">Cannot delete the only remaining clip.</string>
+    <string name="error_playback_failed">Playback error: %1$s</string>
+
+    <!-- Editor Screen -->
+    <string name="editor_tool_select">Select</string>
+    <string name="editor_tool_trim">Trim</string>
+    <string name="editor_tool_split">Split</string>
+    <string name="editor_tool_text">Text</string>
+    <string name="editor_tool_export">Export</string>
+    <string name="editor_play">Play</string>
+    <string name="editor_pause">Pause</string>
+    <string name="editor_seek_back">Seek back 1 second</string>
+    <string name="editor_seek_forward">Seek forward 1 second</string>
+    <string name="editor_zoom_in">Zoom in timeline</string>
+    <string name="editor_zoom_out">Zoom out timeline</string>
+    <string name="editor_clip_label">Clip %1$d</string>
+    <string name="editor_trim_range">Trim: %1$s – %2$s (%3$s)</string>
+    <string name="editor_trim_reset">Reset Trim</string>
+    <string name="editor_split_action">Split at %1$s</string>
+    <string name="editor_split_hint">Drag the timeline to position the playhead, then split.</string>
+    <string name="editor_delete_clip">Delete Clip</string>
+    <string name="editor_select_hint">Tap a clip or text bar on the timeline to edit. %1$d clip(s) • %2$s</string>
+    <string name="editor_saving">Saved</string>
+    <string name="editor_source_info">%1$dx%2$d • %3$s</string>
+    <string name="editor_source_info_fps">%1$dx%2$d • %3$s fps • %4$s</string>
+    <string name="editor_timeline_label">Timeline</string>
+    <string name="editor_rename_project">Rename project</string>
+    <string name="editor_rename_label">Project name</string>
+    <string name="editor_rename_save">Save</string>
+    <string name="editor_missing_banner_title">Source video unavailable</string>
+    <string name="editor_missing_banner_body">Permission expired or the original video was moved. Re-select it to resume.</string>
+
+    <!-- Multi-Clip Management -->
+    <string name="clip_add">Add Clip</string>
+    <string name="clip_add_short">Add</string>
+    <string name="clip_add_dialog_title">Add Video Clips</string>
+    <string name="clip_add_dialog_body">Choose where to insert the selected video(s) on the timeline.</string>
+    <string name="clip_insert_end">End of timeline</string>
+    <string name="clip_insert_after_selected">After selected clip (#%1$d)</string>
+    <string name="clip_insert_at_playhead">At playhead (%1$s)</string>
+    <string name="clip_move_left">Move Left</string>
+    <string name="clip_move_right">Move Right</string>
+    <string name="clip_replace">Replace</string>
+    <string name="clip_duplicate">Duplicate</string>
+    <string name="clip_added_count">Added %1$d clip(s) to timeline.</string>
+    <string name="clip_added_partial">Added %1$d clip(s), skipped %2$d unsupported.</string>
+    <string name="clip_replaced">Clip replaced.</string>
+    <string name="clip_duplicated">Clip duplicated.</string>
+    <string name="clip_moved">Clip reordered.</string>
+    <string name="importing_multiple_videos">Importing %1$d clip(s)…</string>
+    <string name="export_resolution_label">Output Resolution</string>
+
+    <!-- Text Menu & Editor Panels -->
+    <string name="text_menu_add">Add Text</string>
+    <string name="text_menu_auto_subtitle">Auto Subtitle</string>
+    <string name="text_menu_auto_lyrics">Auto Lyrics</string>
+    <string name="text_menu_templates">Text Templates</string>
+    <string name="text_tab_edit">Edit</string>
+    <string name="text_tab_font">Font</string>
+    <string name="text_tab_style">Style</string>
+    <string name="text_tab_animation">Animation</string>
+    <string name="text_tab_position">Position</string>
+    <string name="text_tab_duration">Duration</string>
+    <string name="text_default_content">Your text</string>
+    <string name="text_input_label">Text content</string>
+    <string name="text_import_font">Import TTF/OTF</string>
+    <string name="text_favorites">Favorites</string>
+    <string name="text_all_fonts">All Fonts</string>
+    <string name="text_layer_up">Bring Forward</string>
+    <string name="text_layer_down">Send Backward</string>
+    <string name="text_center_x">Center X</string>
+    <string name="text_center_y">Center Y</string>
+    <string name="text_reset_transform">Reset</string>
+    <string name="text_presets_title">Style Presets</string>
+    <string name="text_drag_hint">Drag text on preview to reposition</string>
+    <string name="text_track_label">TEXT</string>
+    <string name="text_edit_lines">Edit Lines</string>
+    <string name="text_font_imported">Font imported: %1$s</string>
+    <string name="text_font_import_failed">Unable to import font. Select a valid .ttf or .otf file.</string>
+
+    <!-- Auto Subtitle & Auto Lyrics -->
+    <string name="subtitle_dialog_title">Auto Subtitle</string>
+    <string name="lyrics_dialog_title">Auto Lyrics</string>
+    <string name="subtitle_language_label">Recognition language</string>
+    <string name="subtitle_offline_ready">On-device offline speech engine available.</string>
+    <string name="subtitle_online_notice">Offline speech recognition is unavailable on this device. An internet connection may be required.</string>
+    <string name="lyrics_accuracy_notice">Standard speech recognition may be less accurate for singing over music. You can edit every line and timestamp after generation.</string>
+    <string name="subtitle_start_video_audio">Transcribe Video Audio</string>
+    <string name="subtitle_start_live_mic">Live Sync Capture (Mic)</string>
+    <string name="subtitle_import_lrc_srt">Import SRT / LRC</string>
+    <string name="subtitle_extracting_audio">Extracting audio track…</string>
+    <string name="subtitle_recognizing">Recognizing speech (%1$d%%)…</string>
+    <string name="subtitle_listening">Listening to video audio… Tap Stop when finished.</string>
+    <string name="subtitle_stop">Stop</string>
+    <string name="subtitle_no_audio_track">This video does not contain an audio track.</string>
+    <string name="subtitle_no_speech_detected">No speech or lyrics could be recognized. Try clearer audio, Live Sync Capture, or import an SRT/LRC file.</string>
+    <string name="subtitle_permission_needed">Microphone permission is required for Live Sync Capture.</string>
+    <string name="subtitle_generated_count">Added %1$d line(s) to timeline.</string>
+    <string name="lyrics_editor_title">Edit Subtitles / Lyrics</string>
+    <string name="lyrics_editor_empty">No subtitle or lyric lines yet.</string>
+
+    <!-- Export Dialog -->
+    <string name="export_title">Export Video</string>
+    <string name="export_subtitle">MP4 • H.264 / AAC • Hardware accelerated</string>
+    <string name="export_summary_duration">Output duration: %1$s</string>
+    <string name="export_summary_clips">Clips included: %1$d</string>
+    <string name="export_summary_texts">Text layers burned in: %1$d</string>
+    <string name="export_summary_resolution">Resolution: %1$dx%2$d</string>
+    <string name="export_summary_destination">Saves to Movies/FastVid</string>
+    <string name="export_start">Export MP4</string>
+    <string name="export_in_progress">Exporting…</string>
+    <string name="export_preparing">Preparing media…</string>
+    <string name="export_saving_gallery">Saving to gallery…</string>
+    <string name="export_percent">%1$d%%</string>
+    <string name="export_cancel">Cancel Export</string>
+    <string name="export_success_title">Export Complete</string>
+    <string name="export_success_body">Saved as %1$s in Movies/FastVid.</string>
+    <string name="export_error_title">Export Failed</string>
+    <string name="export_cancelled_title">Export Cancelled</string>
+    <string name="export_cancelled_body">Export was stopped. No partial video was saved to your gallery.</string>
+</resources>
